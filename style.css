@@ -1,0 +1,50 @@
+body{
+    background-image: url(./sunset.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+}
+.navbar{
+    
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 26px;
+    margin-left: 60px;
+    margin-top: 40px;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: -70px;
+    font-size: 23px;
+    margin-left: 80px;
+}
+li{
+    margin-left: 60px;
+}
+.header:hover{
+    color: rgb(139, 37, 37);
+    font-size: 27px;
+    cursor: pointer;
+}
+.section-head{
+     color: rgb(142, 38, 38);
+    font-family: Geogia;
+    font-size: 38px;
+    margin-left: 70px;
+    margin-top: 120px;
+}
+.section-head:hover{
+    color: white;
+    font-size: 40px;
+    font-family: Gabiola;
+}
+p{
+    margin-left: 90px;
+    margin-top: 50px;
+    color: white;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 30px;
+}
